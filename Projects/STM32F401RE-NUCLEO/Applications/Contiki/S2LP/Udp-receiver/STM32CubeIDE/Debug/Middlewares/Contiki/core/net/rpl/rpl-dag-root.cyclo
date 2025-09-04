@@ -1,0 +1,9 @@
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/core/net/rpl/rpl-dag-root.c:53:1:dag_root	2
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/core/net/rpl/rpl-dag-root.c:66:1:get_global_address	6
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/core/net/rpl/rpl-dag-root.c:84:1:create_dag_callback	6
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/core/net/rpl/rpl-dag-root.c:128:1:route_callback	21
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/core/net/rpl/rpl-dag-root.c:144:1:set_global_address	5
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/core/net/rpl/rpl-dag-root.c:170:1:rpl_dag_root_init	2
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/core/net/rpl/rpl-dag-root.c:185:1:rpl_dag_root_init_dag_immediately	12
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/core/net/rpl/rpl-dag-root.c:238:1:rpl_dag_root_init_dag	1
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/core/net/rpl/rpl-dag-root.c:250:1:rpl_dag_root_is_root	4

@@ -1,0 +1,5 @@
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/apps/oma-lwm2m/oma-tlv-writer.c:49:1:write_boolean_tlv	24	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/apps/oma-lwm2m/oma-tlv-writer.c:57:1:write_int_tlv	24	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/apps/oma-lwm2m/oma-tlv-writer.c:64:1:write_float32fix_tlv	32	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/apps/oma-lwm2m/oma-tlv-writer.c:71:1:write_string_tlv	40	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/apps/oma-lwm2m/oma-tlv-writer.c:86:1:oma_tlv_write_resources	72	static

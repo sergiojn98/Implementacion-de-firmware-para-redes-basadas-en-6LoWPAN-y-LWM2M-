@@ -1,0 +1,7 @@
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/ST/Contiki_STM32_Library/dev/button-sensor.c:58:13:init	1
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/ST/Contiki_STM32_Library/dev/button-sensor.c:66:13:activate	1
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/ST/Contiki_STM32_Library/dev/button-sensor.c:71:13:deactivate	1
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/ST/Contiki_STM32_Library/dev/button-sensor.c:76:12:active	1
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/ST/Contiki_STM32_Library/dev/button-sensor.c:81:12:value	1
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/ST/Contiki_STM32_Library/dev/button-sensor.c:87:12:configure	4
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/ST/Contiki_STM32_Library/dev/button-sensor.c:105:12:status	2

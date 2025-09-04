@@ -1,0 +1,15 @@
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/apps/ipso-objects/ipso-leds-control.c:80:1:read_state	2
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/apps/ipso-objects/ipso-leds-control.c:92:1:write_state	6
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/apps/ipso-objects/ipso-leds-control.c:127:1:get_color	5
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/apps/ipso-objects/ipso-leds-control.c:140:1:read_color	2
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/apps/ipso-objects/ipso-leds-control.c:153:1:read_on_time	3
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/apps/ipso-objects/ipso-leds-control.c:172:1:write_on_time	5
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/apps/ipso-objects/ipso-leds-control.c:201:1:lwm2m_get_h_leds_control	1
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/apps/ipso-objects/ipso-leds-control.c:201:1:lwm2m_put_h_leds_control	1
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/apps/ipso-objects/ipso-leds-control.c:201:1:lwm2m_post_h_leds_control	1
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/apps/ipso-objects/ipso-leds-control.c:201:1:lwm2m_delete_h_leds_control	1
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/apps/ipso-objects/ipso-leds-control.c:204:1:bit_no	4
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/apps/ipso-objects/ipso-leds-control.c:222:1:ipso_leds_control_init	2
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/apps/ipso-objects/ipso-leds-control.c:242:6:write_led_external	3
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/apps/ipso-objects/ipso-leds-control.c:260:5:read_led_external	1
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/apps/ipso-objects/ipso-leds-control.c:266:5:led_index_of	4

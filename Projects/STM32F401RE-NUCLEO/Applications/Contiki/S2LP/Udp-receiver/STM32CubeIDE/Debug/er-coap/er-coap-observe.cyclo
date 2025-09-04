@@ -1,0 +1,9 @@
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/apps/er-coap/er-coap-observe.c:63:1:add_observer	3
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/apps/er-coap/er-coap-observe.c:97:1:coap_remove_observer	1
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/apps/er-coap/er-coap-observe.c:107:1:coap_remove_observer_by_client	4
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/apps/er-coap/er-coap-observe.c:126:1:coap_remove_observer_by_token	6
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/apps/er-coap/er-coap-observe.c:146:1:coap_remove_observer_by_uri	7
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/apps/er-coap/er-coap-observe.c:166:1:coap_remove_observer_by_mid	5
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/apps/er-coap/er-coap-observe.c:186:1:coap_notify_observers	1
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/apps/er-coap/er-coap-observe.c:193:1:coap_notify_observers_sub	8
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/apps/er-coap/er-coap-observe.c:264:1:coap_observe_handler	7

@@ -1,0 +1,11 @@
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/apps/oma-lwm2m/lwm2m-plain-text.c:59:1:lwm2m_plain_text_read_int	32	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/apps/oma-lwm2m/lwm2m-plain-text.c:79:1:lwm2m_plain_text_read_float32fix	48	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/apps/oma-lwm2m/lwm2m-plain-text.c:125:1:lwm2m_plain_text_write_float32fix	112	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/apps/oma-lwm2m/lwm2m-plain-text.c:156:1:write_boolean	24	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/apps/oma-lwm2m/lwm2m-plain-text.c:171:1:write_int	32	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/apps/oma-lwm2m/lwm2m-plain-text.c:182:1:write_float32fix	24	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/apps/oma-lwm2m/lwm2m-plain-text.c:189:1:write_string	40	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/apps/oma-lwm2m/lwm2m-plain-text.c:209:1:read_int	24	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/apps/oma-lwm2m/lwm2m-plain-text.c:216:1:read_string	24	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/apps/oma-lwm2m/lwm2m-plain-text.c:229:1:read_float32fix	24	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/apps/oma-lwm2m/lwm2m-plain-text.c:236:1:read_boolean	24	static

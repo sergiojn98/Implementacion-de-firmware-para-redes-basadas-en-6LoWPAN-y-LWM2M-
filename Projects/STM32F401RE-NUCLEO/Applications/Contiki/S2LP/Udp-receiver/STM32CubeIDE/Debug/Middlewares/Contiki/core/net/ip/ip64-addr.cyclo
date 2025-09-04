@@ -1,0 +1,6 @@
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/core/net/ip/ip64-addr.c:44:1:ip64_addr_copy4	1
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/core/net/ip/ip64-addr.c:50:1:ip64_addr_copy6	1
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/core/net/ip/ip64-addr.c:56:1:ip64_addr_4to6	1
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/core/net/ip/ip64-addr.c:77:1:ip64_addr_6to4	2
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/core/net/ip/ip64-addr.c:102:1:ip64_addr_is_ip64	1
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/core/net/ip/ip64-addr.c:108:1:ip64_addr_set_prefix	1

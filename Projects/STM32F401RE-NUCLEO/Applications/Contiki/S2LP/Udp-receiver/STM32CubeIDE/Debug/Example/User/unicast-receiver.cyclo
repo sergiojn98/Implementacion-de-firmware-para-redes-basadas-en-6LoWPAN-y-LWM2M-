@@ -1,0 +1,3 @@
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Projects/STM32F401RE-NUCLEO/Applications/Contiki/S2LP/Udp-receiver/Src/unicast-receiver.c:71:1:receiver	1
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Projects/STM32F401RE-NUCLEO/Applications/Contiki/S2LP/Udp-receiver/Src/unicast-receiver.c:91:1:set_global_address	5
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Projects/STM32F401RE-NUCLEO/Applications/Contiki/S2LP/Udp-receiver/Src/unicast-receiver.c:134:1:process_thread_unicast_receiver_process	8

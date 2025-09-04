@@ -1,0 +1,13 @@
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/core/net/queuebuf.c:273:1:queuebuf_load_to_ram	16	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/core/net/queuebuf.c:280:1:queuebuf_init	8	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/core/net/queuebuf.c:297:1:queuebuf_numfree	8	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/core/net/queuebuf.c:307:1:queuebuf_new_from_packetbuf	16	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/core/net/queuebuf.c:370:1:queuebuf_update_attr_from_packetbuf	24	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/core/net/queuebuf.c:382:1:queuebuf_update_from_packetbuf	24	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/core/net/queuebuf.c:395:1:queuebuf_free	16	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/core/net/queuebuf.c:419:1:queuebuf_to_packetbuf	24	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/core/net/queuebuf.c:429:1:queuebuf_dataptr	24	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/core/net/queuebuf.c:439:1:queuebuf_datalen	24	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/core/net/queuebuf.c:446:1:queuebuf_addr	24	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/core/net/queuebuf.c:453:1:queuebuf_attr	24	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/core/net/queuebuf.c:460:1:queuebuf_debug_print	4	static

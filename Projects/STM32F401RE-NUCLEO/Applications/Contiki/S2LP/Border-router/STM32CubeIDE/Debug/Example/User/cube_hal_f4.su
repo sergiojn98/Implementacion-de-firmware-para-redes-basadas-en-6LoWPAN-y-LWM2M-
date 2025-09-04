@@ -1,0 +1,5 @@
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Projects/STM32F401RE-NUCLEO/Applications/Contiki/S2LP/Border-router/Src/cube_hal_f4.c:61:6:RTC_Config	8	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Projects/STM32F401RE-NUCLEO/Applications/Contiki/S2LP/Border-router/Src/cube_hal_f4.c:94:6:RTC_TimeStampConfig	32	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Projects/STM32F401RE-NUCLEO/Applications/Contiki/S2LP/Border-router/Src/cube_hal_f4.c:150:6:SystemClock_Config	88	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Projects/STM32F401RE-NUCLEO/Applications/Contiki/S2LP/Border-router/Src/cube_hal_f4.c:202:6:MX_GPIO_Init	24	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Projects/STM32F401RE-NUCLEO/Applications/Contiki/S2LP/Border-router/Src/cube_hal_f4.c:218:6:Error_Handler	8	static

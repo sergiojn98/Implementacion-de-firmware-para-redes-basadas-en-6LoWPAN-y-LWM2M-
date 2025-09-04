@@ -1,0 +1,10 @@
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Drivers/BSP/Components/S2LP/S2LP_Library/Src/S2LP_PktBasic.c:97:6:S2LPPktBasicInit	7
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Drivers/BSP/Components/S2LP/S2LP_Library/Src/S2LP_PktBasic.c:188:6:S2LPPktBasicGetInfo	2
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Drivers/BSP/Components/S2LP/S2LP_Library/Src/S2LP_PktBasic.c:235:6:S2LPPktBasicAddressesInit	4
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Drivers/BSP/Components/S2LP/S2LP_Library/Src/S2LP_PktBasic.c:287:6:S2LPPktBasicGetAddressesInfo	1
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Drivers/BSP/Components/S2LP/S2LP_Library/Src/S2LP_PktBasic.c:308:6:S2LPPktBasicSetFormat	1
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Drivers/BSP/Components/S2LP/S2LP_Library/Src/S2LP_PktBasic.c:335:6:S2LPPktBasicAddressField	2
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Drivers/BSP/Components/S2LP/S2LP_Library/Src/S2LP_PktBasic.c:357:18:S2LPPktBasicGetAddressField	2
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Drivers/BSP/Components/S2LP/S2LP_Library/Src/S2LP_PktBasic.c:381:6:S2LPPktBasicSetPayloadLength	2
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Drivers/BSP/Components/S2LP/S2LP_Library/Src/S2LP_PktBasic.c:403:10:S2LPPktBasicGetPayloadLength	2
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Drivers/BSP/Components/S2LP/S2LP_Library/Src/S2LP_PktBasic.c:422:10:S2LPPktBasicGetReceivedPktLength	2

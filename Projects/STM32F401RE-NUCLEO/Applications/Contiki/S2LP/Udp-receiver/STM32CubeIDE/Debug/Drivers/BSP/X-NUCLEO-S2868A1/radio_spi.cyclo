@@ -1,0 +1,9 @@
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Drivers/BSP/X-NUCLEO-S2868A1/Src/radio_spi.c:116:6:RadioSpiDeinit	3
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Drivers/BSP/X-NUCLEO-S2868A1/Src/radio_spi.c:184:6:RadioSpiSetBaudrate	2
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Drivers/BSP/X-NUCLEO-S2868A1/Src/radio_spi.c:202:6:RadioSpiInit	3
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Drivers/BSP/X-NUCLEO-S2868A1/Src/radio_spi.c:270:13:RadioSpiWriteRegisters	1
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Drivers/BSP/X-NUCLEO-S2868A1/Src/radio_spi.c:303:13:RadioSpiReadRegisters	1
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Drivers/BSP/X-NUCLEO-S2868A1/Src/radio_spi.c:327:13:RadioSpiCommandStrobes	1
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Drivers/BSP/X-NUCLEO-S2868A1/Src/radio_spi.c:352:13:RadioSpiWriteFifo	1
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Drivers/BSP/X-NUCLEO-S2868A1/Src/radio_spi.c:378:13:RadioSpiReadFifo	1
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Drivers/BSP/X-NUCLEO-S2868A1/Src/radio_spi.c:399:20:RadioSpiGetStruct	1

@@ -1,0 +1,6 @@
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Drivers/BSP/Components/spirit1/SPIRIT1_Library/Src/SPIRIT_Management.c:89:6:SpiritManagementSetFrequencyBase	15
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Drivers/BSP/Components/spirit1/SPIRIT1_Library/Src/SPIRIT_Management.c:186:9:SpiritManagementWaVcoCalibration	15
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Drivers/BSP/Components/spirit1/SPIRIT1_Library/Src/SPIRIT_Management.c:286:6:SpiritManagementWaCmdStrobeTx	4
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Drivers/BSP/Components/spirit1/SPIRIT1_Library/Src/SPIRIT_Management.c:312:6:SpiritManagementWaCmdStrobeRx	2
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Drivers/BSP/Components/spirit1/SPIRIT1_Library/Src/SPIRIT_Management.c:323:6:SpiritManagementWaTRxFcMem	1
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Drivers/BSP/Components/spirit1/SPIRIT1_Library/Src/SPIRIT_Management.c:330:6:SpiritManagementWaExtraCurrent	1

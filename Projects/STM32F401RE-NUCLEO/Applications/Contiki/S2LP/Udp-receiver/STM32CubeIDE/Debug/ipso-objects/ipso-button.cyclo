@@ -1,0 +1,16 @@
+../../../../../../../../Middlewares/Third_Party/Contiki/apps/oma-lwm2m/lwm2m-object.h:342:1:lwm2m_object_get_coap_resource	1
+../../../../../../../../Middlewares/Third_Party/Contiki/apps/oma-lwm2m/lwm2m-object.h:348:1:lwm2m_object_notify_observers	1
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/apps/ipso-objects/ipso-button.c:74:1:read_state	2
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/apps/ipso-objects/ipso-button.c:83:1:read_pol	1
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/apps/ipso-objects/ipso-button.c:89:1:write_pol	1
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/apps/ipso-objects/ipso-button.c:99:1:read_dbt	1
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/apps/ipso-objects/ipso-button.c:105:1:write_dbt	1
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/apps/ipso-objects/ipso-button.c:115:1:read_edg	1
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/apps/ipso-objects/ipso-button.c:121:1:write_edg	1
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/apps/ipso-objects/ipso-button.c:142:1:lwm2m_get_h_button	1
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/apps/ipso-objects/ipso-button.c:142:1:lwm2m_put_h_button	1
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/apps/ipso-objects/ipso-button.c:142:1:lwm2m_post_h_button	1
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/apps/ipso-objects/ipso-button.c:142:1:lwm2m_delete_h_button	1
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/apps/ipso-objects/ipso-button.c:145:1:reset_counter	1
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/apps/ipso-objects/ipso-button.c:154:1:ipso_button_init	1
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/apps/ipso-objects/ipso-button.c:161:1:process_thread_button_notify_process	6

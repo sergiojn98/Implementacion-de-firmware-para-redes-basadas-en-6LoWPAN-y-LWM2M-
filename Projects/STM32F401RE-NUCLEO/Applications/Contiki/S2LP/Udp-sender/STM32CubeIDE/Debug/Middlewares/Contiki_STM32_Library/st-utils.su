@@ -1,0 +1,7 @@
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/ST/Contiki_STM32_Library/Src/st-utils.c:48:1:st_utils_print_local_addresses	16	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/ST/Contiki_STM32_Library/Src/st-utils.c:68:1:st_utils_get_address_literal	24	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/ST/Contiki_STM32_Library/Src/st-utils.c:104:1:st_utils_local_to_prefix_address	16	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/ST/Contiki_STM32_Library/Src/st-utils.c:119:1:st_utils_get_parent_address	16	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/ST/Contiki_STM32_Library/Src/st-utils.c:143:1:st_utils_get_parent_literal	24	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/ST/Contiki_STM32_Library/Src/st-utils.c:174:1:st_utils_get_parent_literal_cmp	16	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/ST/Contiki_STM32_Library/Src/st-utils.c:188:1:st_utils_ipaddr_sprintf	40	static

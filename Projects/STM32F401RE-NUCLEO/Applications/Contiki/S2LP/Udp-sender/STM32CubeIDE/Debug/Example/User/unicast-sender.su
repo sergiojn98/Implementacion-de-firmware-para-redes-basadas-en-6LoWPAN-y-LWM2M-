@@ -1,0 +1,4 @@
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Projects/STM32F401RE-NUCLEO/Applications/Contiki/S2LP/Udp-sender/Src/unicast-sender.c:163:1:receiver	24	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Projects/STM32F401RE-NUCLEO/Applications/Contiki/S2LP/Udp-sender/Src/unicast-sender.c:264:1:periodic_sender	40	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Projects/STM32F401RE-NUCLEO/Applications/Contiki/S2LP/Udp-sender/Src/unicast-sender.c:301:1:set_global_address	32	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Projects/STM32F401RE-NUCLEO/Applications/Contiki/S2LP/Udp-sender/Src/unicast-sender.c:322:1:process_thread_unicast_sender_process	40	static

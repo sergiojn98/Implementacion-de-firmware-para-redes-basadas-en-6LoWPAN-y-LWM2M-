@@ -1,0 +1,7 @@
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Drivers/BSP/X-NUCLEO-IDS01Ax/Src/radio_gpio.c:204:6:RadioGpioInit	48	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Drivers/BSP/X-NUCLEO-IDS01Ax/Src/radio_gpio.c:265:6:RadioGpioInterruptCmd	24	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Drivers/BSP/X-NUCLEO-IDS01Ax/Src/radio_gpio.c:296:12:RadioGpioGetLevel	24	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Drivers/BSP/X-NUCLEO-IDS01Ax/Src/radio_gpio.c:323:6:RadioGpioSetLevel	16	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Drivers/BSP/X-NUCLEO-IDS01Ax/Src/radio_gpio.c:335:6:RadioEnterShutdown	8	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Drivers/BSP/X-NUCLEO-IDS01Ax/Src/radio_gpio.c:348:6:RadioExitShutdown	16	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Drivers/BSP/X-NUCLEO-IDS01Ax/Src/radio_gpio.c:363:12:RadioCheckShutdown	8	static

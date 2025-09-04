@@ -1,0 +1,20 @@
+--- Projects/Multi/Applications/Contiki/Udp-receiver/SW4STM32/STM32F401RE-Nucleo/S2LP_STM32F401RE_Nucleo/.cproject	2019-12-13 11:19:30.000000000 +0100
++++ Projects/Multi/Applications/Contiki/Udp-receiver/SW4STM32/STM32F401RE-Nucleo/S2LP_STM32F401RE_Nucleo/.cproject	2020-11-11 12:58:13.005025600 +0100
+@@ -60,7 +60,7 @@
+ 								</option>
+ 								<option id="gnu.c.compiler.option.preprocessor.def.symbols.1626814608" name="Defined symbols (-D)" superClass="gnu.c.compiler.option.preprocessor.def.symbols" useByScannerDiscovery="false" valueType="definedSymbols">
+ 									<listOptionValue builtIn="false" value="X_NUCLEO_S2868A1"/>
+-									<listOptionValue builtIn="false" value="RADIO_USES_LONG_PREAMBLE=1"/>
++									<listOptionValue builtIn="false" value="RADIO_USES_LONG_PREAMBLE=0"/>
+ 									<listOptionValue builtIn="false" value="RADIO_LOW_POWER=0"/>
+ 									<listOptionValue builtIn="false" value="MCU_LOW_POWER=0"/>
+ 									<listOptionValue builtIn="false" value="PROJECT_CONF_H=1"/>
+@@ -170,7 +170,7 @@
+ 						</toolChain>
+ 					</folderInfo>
+ 					<sourceEntries>
+-						<entry excluding="Drivers/BSP/Components/SPIRIT1/SPIRIT1_Library|Drivers/BSP/Components/SPIRIT1|Drivers/BSP/X-NUCLEO-IDS01Ax|Drivers/BSP/X-NUCLEO-IDS01Ax/radio_spi.c|Drivers/BSP/X-NUCLEO-IDS01Ax/radio_gpio.c|Drivers/BSP/X-NUCLEO-IDS01Ax/radio_shield_config.c" flags="VALUE_WORKSPACE_PATH|RESOLVED" kind="sourcePath" name=""/>
++						<entry excluding="Drivers/BSP/X-NUCLEO-IDS01Ax|Drivers/BSP/X-NUCLEO-IDS01Ax/radio_shield_config.c|Drivers/BSP/X-NUCLEO-IDS01Ax/radio_spi.c|Drivers/BSP/Components/SPIRIT1/SPIRIT1_Library|Drivers/BSP/Components/SPIRIT1|Drivers/BSP/X-NUCLEO-IDS01Ax/radio_gpio.c" flags="VALUE_WORKSPACE_PATH|RESOLVED" kind="sourcePath" name=""/>
+ 					</sourceEntries>
+ 				</configuration>
+ 			</storageModule>

@@ -1,0 +1,5 @@
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Projects/STM32F401RE-NUCLEO/Applications/WMBusStandalone/S2LP-TxCW-Meter/Src/TxCW_meter.c:84:6:SndIrMeterApplication	2
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Projects/STM32F401RE-NUCLEO/Applications/WMBusStandalone/S2LP-TxCW-Meter/Src/TxCW_meter.c:105:5:main	1
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Projects/STM32F401RE-NUCLEO/Applications/WMBusStandalone/S2LP-TxCW-Meter/Src/TxCW_meter.c:147:6:WMBus_LinkConfirmInstallReqReceived_CB	1
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Projects/STM32F401RE-NUCLEO/Applications/WMBusStandalone/S2LP-TxCW-Meter/Src/TxCW_meter.c:159:6:WMBus_LinkCnfIRTimeout_CB	1
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Projects/STM32F401RE-NUCLEO/Applications/WMBusStandalone/S2LP-TxCW-Meter/Src/TxCW_meter.c:170:6:WMBus_LinkSendNkeReceived_CB	1

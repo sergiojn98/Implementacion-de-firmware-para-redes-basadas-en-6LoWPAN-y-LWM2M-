@@ -1,0 +1,27 @@
+################################################################################
+# Automatically-generated file. Do not edit!
+# Toolchain: GNU Tools for STM32 (12.3.rel1)
+################################################################################
+
+# Add inputs and outputs from these tool invocations to the build variables 
+C_SRCS += \
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/apps/servreg-hack/servreg-hack.c 
+
+OBJS += \
+./Middlewares/Contiki/apps/servreg-hack/servreg-hack.o 
+
+C_DEPS += \
+./Middlewares/Contiki/apps/servreg-hack/servreg-hack.d 
+
+
+# Each subdirectory must supply rules for building sources it contributes
+Middlewares/Contiki/apps/servreg-hack/servreg-hack.o: /Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/apps/servreg-hack/servreg-hack.c Middlewares/Contiki/apps/servreg-hack/subdir.mk
+	arm-none-eabi-gcc "$<" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_S2_LP_DEFAULT -DUSE_STM32F4XX_NUCLEO -DPROJECT_CONF_H=1 -DCONTIKI=1 -DNETSTACK_CONF_WITH_RIME -DWITH_ASCII -DUIP_CONF_IPV6_RPL=0 -DUSE_HAL_DRIVER -DVECT_TAB_FLASH -DUSE_SYSTICK_DELAY '-DPROJECT_CONF_H=/"project-conf.h/"' -DRADIO_USES_LONG_PREAMBLE=1 -DIAR_ARM_CM3 -DWITH_UIP -DX_NUCLEO_S2868A1 -DNETSTACK_CONF_WITH_IPV6=1 -DMCU_LOW_POWER=0 -DRADIO_LOW_POWER=0 -DSTM32F401xE -DUSE_USART2 -DHSE_VALUE=84000000ul -DAUTOSTART_ENABLE=1 -DSERIAL_SNIFFER -DUIP_CONF_TCP=1 -DUSE_STDPERIPH_DRIVER -DWITH_UIP6=1 -c -I../../Inc -I../../../../../../../../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../../../../../../../../Drivers/CMSIS/Include -I../../../../../../../../Drivers/STM32F4xx_HAL_Driver/Inc -I../../../../../../../../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../../../../../../../../Drivers/BSP/STM32F4xx-Nucleo -I../../../../../../../../Drivers/BSP/X-NUCLEO-S2868A1/Inc -I../../../../../../../../Middlewares/ST/Contiki_STM32_Library -I../../../../../../../../Middlewares/ST/Contiki_STM32_Library/Inc -I../../../../../../../../Middlewares/ST/Contiki_STM32_Library/dev -I../../../../../../../../Drivers/BSP/Components -I../../../../../../../../Drivers/BSP/Components/S2LP/S2LP_Library/Inc -I../../../../../../../../Drivers/BSP/Components/S2LP/S2LP_Util/Inc -I../../../../../../../../Middlewares/Third_Party/Contiki -I../../../../../../../../Middlewares/Third_Party/Contiki/core -I../../../../../../../../Middlewares/Third_Party/Contiki/core/sys -I../../../../../../../../Middlewares/Third_Party/Contiki/core/net -I../../../../../../../../Middlewares/Third_Party/Contiki/core/dev -I../../../../../../../../Middlewares/Third_Party/Contiki/core/net/ip -I../../../../../../../../Middlewares/Third_Party/Contiki/core/net/ipv6 -I../../../../../../../../Middlewares/Third_Party/Contiki/core/net/llsec -I../../../../../../../../Middlewares/Third_Party/Contiki/core/net/rpl -I../../../../../../../../Middlewares/Third_Party/Contiki/core/lib -I../../../../../../../../Middlewares/Third_Party/Contiki/apps/servreg-hack -I../../../../../../../Multi/Applications/Contiki/Serial-sniffer/Inc -I../../../../../../../Multi/Applications/Contiki/Serial-sniffer/Src/sniffer -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Middlewares/Contiki/apps/servreg-hack/servreg-hack.d" -MT"$@" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "$@"
+
+clean: clean-Middlewares-2f-Contiki-2f-apps-2f-servreg-2d-hack
+
+clean-Middlewares-2f-Contiki-2f-apps-2f-servreg-2d-hack:
+	-$(RM) ./Middlewares/Contiki/apps/servreg-hack/servreg-hack.cyclo ./Middlewares/Contiki/apps/servreg-hack/servreg-hack.d ./Middlewares/Contiki/apps/servreg-hack/servreg-hack.o ./Middlewares/Contiki/apps/servreg-hack/servreg-hack.su
+
+.PHONY: clean-Middlewares-2f-Contiki-2f-apps-2f-servreg-2d-hack
+

@@ -1,0 +1,7 @@
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Projects/STM32F401RE-NUCLEO/Applications/Contiki/S2LP/Border-router/Src/httpd-simple.c:87:1:send_string	4
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Projects/STM32F401RE-NUCLEO/Applications/Contiki/S2LP/Border-router/Src/httpd-simple.c:98:1:send_headers	7
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Projects/STM32F401RE-NUCLEO/Applications/Contiki/S2LP/Border-router/Src/httpd-simple.c:130:1:handle_output	14
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Projects/STM32F401RE-NUCLEO/Applications/Contiki/S2LP/Border-router/Src/httpd-simple.c:163:1:handle_input	13
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Projects/STM32F401RE-NUCLEO/Applications/Contiki/S2LP/Border-router/Src/httpd-simple.c:213:1:handle_connection	2
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Projects/STM32F401RE-NUCLEO/Applications/Contiki/S2LP/Border-router/Src/httpd-simple.c:223:1:httpd_appcall	10
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Projects/STM32F401RE-NUCLEO/Applications/Contiki/S2LP/Border-router/Src/httpd-simple.c:266:1:httpd_init	1

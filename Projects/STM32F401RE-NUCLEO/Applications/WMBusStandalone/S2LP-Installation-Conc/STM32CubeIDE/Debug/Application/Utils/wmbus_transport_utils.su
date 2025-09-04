@@ -1,0 +1,5 @@
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/ST/WMBUS_Library_2013/wmbus_transport_utils.c:65:10:WMBus_GetHeaderLength	16	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/ST/WMBUS_Library_2013/wmbus_transport_utils.c:112:10:WMBus_GetConfigWord	24	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/ST/WMBUS_Library_2013/wmbus_transport_utils.c:145:9:WMBus_GetAccessNum	24	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/ST/WMBUS_Library_2013/wmbus_transport_utils.c:172:6:WMBus_SetConfigWord	24	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/ST/WMBUS_Library_2013/wmbus_transport_utils.c:203:6:WMBus_SetAccessNum	24	static

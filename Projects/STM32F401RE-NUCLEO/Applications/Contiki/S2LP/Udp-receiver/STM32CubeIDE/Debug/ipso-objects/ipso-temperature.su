@@ -1,0 +1,11 @@
+../../../../../../../../Middlewares/Third_Party/Contiki/apps/oma-lwm2m/lwm2m-object.h:342:1:lwm2m_object_get_coap_resource	16	static
+../../../../../../../../Middlewares/Third_Party/Contiki/apps/oma-lwm2m/lwm2m-object.h:348:1:lwm2m_object_notify_observers	16	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/apps/ipso-objects/ipso-temperature.c:81:1:lwm2m_get_h_temperature	32	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/apps/ipso-objects/ipso-temperature.c:81:1:lwm2m_put_h_temperature	32	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/apps/ipso-objects/ipso-temperature.c:81:1:lwm2m_post_h_temperature	32	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/apps/ipso-objects/ipso-temperature.c:81:1:lwm2m_delete_h_temperature	32	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/apps/ipso-objects/ipso-temperature.c:83:1:temp	48	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/apps/ipso-objects/ipso-temperature.c:95:1:reset_minmax	32	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/apps/ipso-objects/ipso-temperature.c:114:1:read_temp	40	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/apps/ipso-objects/ipso-temperature.c:144:1:handle_periodic_timer	24	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/apps/ipso-objects/ipso-temperature.c:159:6:ipso_temperature_init	16	static

@@ -1,0 +1,6 @@
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Drivers/BSP/Components/S2LP/S2LP_Library/Src/S2LP_Timer_ex.c:59:6:S2LPTimerSetRxTimerMs	1
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Drivers/BSP/Components/S2LP/S2LP_Library/Src/S2LP_Timer_ex.c:64:6:S2LPTimerGetRxTimer	1
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Drivers/BSP/Components/S2LP/S2LP_Library/Src/S2LP_Timer_ex.c:73:6:S2LPTimerSetWakeUpTimerMs	1
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Drivers/BSP/Components/S2LP/S2LP_Library/Src/S2LP_Timer_ex.c:78:6:S2LPTimerSetWakeUpTimerReloadMs	1
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Drivers/BSP/Components/S2LP/S2LP_Library/Src/S2LP_Timer_ex.c:83:6:S2LPTimerGetWakeUpTimer	1
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Drivers/BSP/Components/S2LP/S2LP_Library/Src/S2LP_Timer_ex.c:92:6:S2LPTimerGetWakeUpTimerReload	1

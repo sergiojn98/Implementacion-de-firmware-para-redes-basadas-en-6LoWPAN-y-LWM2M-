@@ -1,0 +1,12 @@
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Projects/STM32F401RE-NUCLEO/Applications/WMBusStandalone/SPIRIT1-Meter/Src/radio_hal.c:166:6:Radio_HAL_Init	8	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Projects/STM32F401RE-NUCLEO/Applications/WMBusStandalone/SPIRIT1-Meter/Src/radio_hal.c:260:6:Radio_WMBus_Init	24	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Projects/STM32F401RE-NUCLEO/Applications/WMBusStandalone/SPIRIT1-Meter/Src/radio_hal.c:332:6:Radio_WMBus_On	8	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Projects/STM32F401RE-NUCLEO/Applications/WMBusStandalone/SPIRIT1-Meter/Src/radio_hal.c:352:6:Enter_LP_mode	8	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Projects/STM32F401RE-NUCLEO/Applications/WMBusStandalone/SPIRIT1-Meter/Src/radio_hal.c:419:6:Exit_LP_mode	8	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Projects/STM32F401RE-NUCLEO/Applications/WMBusStandalone/SPIRIT1-Meter/Src/radio_hal.c:457:6:MCU_Enter_StopMode	8	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Projects/STM32F401RE-NUCLEO/Applications/WMBusStandalone/SPIRIT1-Meter/Src/radio_hal.c:467:6:MCU_Enter_StandbyMode	8	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Projects/STM32F401RE-NUCLEO/Applications/WMBusStandalone/SPIRIT1-Meter/Src/radio_hal.c:477:6:MCU_Enter_SleepMode	8	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Projects/STM32F401RE-NUCLEO/Applications/WMBusStandalone/SPIRIT1-Meter/Src/radio_hal.c:488:6:RadioPowerON	16	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Projects/STM32F401RE-NUCLEO/Applications/WMBusStandalone/SPIRIT1-Meter/Src/radio_hal.c:523:6:RadioPowerOFF	8	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Projects/STM32F401RE-NUCLEO/Applications/WMBusStandalone/SPIRIT1-Meter/Src/radio_hal.c:542:6:RadioStandBy	8	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Projects/STM32F401RE-NUCLEO/Applications/WMBusStandalone/SPIRIT1-Meter/Src/radio_hal.c:558:6:HAL_GPIO_EXTI_Callback	16	static

@@ -1,0 +1,5 @@
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Drivers/BSP/Components/S2LP/S2LP_Library/Src/S2LP_General.c:118:6:S2LPGeneralSetExtRef	2
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Drivers/BSP/Components/S2LP/S2LP_Library/Src/S2LP_General.c:141:12:S2LPGeneralGetExtRef	1
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Drivers/BSP/Components/S2LP/S2LP_Library/Src/S2LP_General.c:154:9:S2LPGeneralGetDevicePN	1
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Drivers/BSP/Components/S2LP/S2LP_Library/Src/S2LP_General.c:166:9:S2LPGeneralGetVersion	1
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Drivers/BSP/Components/S2LP/S2LP_Library/Src/S2LP_General.c:180:6:S2LPRadioSetExternalSmpsMode	2

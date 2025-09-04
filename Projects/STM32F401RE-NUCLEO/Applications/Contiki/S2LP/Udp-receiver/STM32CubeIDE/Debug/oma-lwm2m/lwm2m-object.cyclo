@@ -1,0 +1,13 @@
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/apps/oma-lwm2m/lwm2m-object.c:49:1:lwm2m_object_is_resource_string	5
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/apps/oma-lwm2m/lwm2m-object.c:63:1:lwm2m_object_get_resource_string	7
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/apps/oma-lwm2m/lwm2m-object.c:87:1:lwm2m_object_get_resource_strlen	7
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/apps/oma-lwm2m/lwm2m-object.c:110:1:lwm2m_object_set_resource_string	8
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/apps/oma-lwm2m/lwm2m-object.c:142:1:lwm2m_object_is_resource_int	5
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/apps/oma-lwm2m/lwm2m-object.c:156:1:lwm2m_object_get_resource_int	8
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/apps/oma-lwm2m/lwm2m-object.c:183:1:lwm2m_object_set_resource_int	6
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/apps/oma-lwm2m/lwm2m-object.c:207:1:lwm2m_object_is_resource_floatfix	5
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/apps/oma-lwm2m/lwm2m-object.c:221:1:lwm2m_object_get_resource_floatfix	8
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/apps/oma-lwm2m/lwm2m-object.c:248:1:lwm2m_object_set_resource_floatfix	6
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/apps/oma-lwm2m/lwm2m-object.c:272:1:lwm2m_object_is_resource_boolean	5
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/apps/oma-lwm2m/lwm2m-object.c:286:1:lwm2m_object_get_resource_boolean	8
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/apps/oma-lwm2m/lwm2m-object.c:313:1:lwm2m_object_set_resource_boolean	6

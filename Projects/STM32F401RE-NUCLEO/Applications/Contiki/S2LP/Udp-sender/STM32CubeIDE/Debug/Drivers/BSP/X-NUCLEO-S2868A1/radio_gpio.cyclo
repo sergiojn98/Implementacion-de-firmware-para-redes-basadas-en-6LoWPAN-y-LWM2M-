@@ -1,0 +1,8 @@
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Drivers/BSP/X-NUCLEO-S2868A1/Src/radio_gpio.c:203:6:RadioGpioInit	8
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Drivers/BSP/X-NUCLEO-S2868A1/Src/radio_gpio.c:272:6:RadioGpioInterruptCmd	4
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Drivers/BSP/X-NUCLEO-S2868A1/Src/radio_gpio.c:303:12:RadioGpioGetLevel	1
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Drivers/BSP/X-NUCLEO-S2868A1/Src/radio_gpio.c:324:6:RadioGpioSetLevel	1
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Drivers/BSP/X-NUCLEO-S2868A1/Src/radio_gpio.c:336:6:RadioEnterShutdown	1
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Drivers/BSP/X-NUCLEO-S2868A1/Src/radio_gpio.c:348:6:RadioExitShutdown	2
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Drivers/BSP/X-NUCLEO-S2868A1/Src/radio_gpio.c:363:12:RadioCheckShutdown	1
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Drivers/BSP/X-NUCLEO-S2868A1/Src/radio_gpio.c:376:6:RangeExtGpioInit	1

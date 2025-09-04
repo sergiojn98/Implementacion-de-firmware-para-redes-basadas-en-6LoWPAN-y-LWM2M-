@@ -1,0 +1,9 @@
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Drivers/BSP/X-NUCLEO-IDS01Ax/Src/radio_spi.c:125:6:RadioSpiInit	8	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Drivers/BSP/X-NUCLEO-IDS01Ax/Src/radio_spi.c:154:6:HAL_SPI_MspInit	56	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Drivers/BSP/X-NUCLEO-IDS01Ax/Src/radio_spi.c:210:13:SPI_Write	24	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Drivers/BSP/X-NUCLEO-IDS01Ax/Src/radio_spi.c:231:13:SPI_Error	8	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Drivers/BSP/X-NUCLEO-IDS01Ax/Src/radio_spi.c:248:13:RadioSpiWriteRegisters	48	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Drivers/BSP/X-NUCLEO-IDS01Ax/Src/radio_spi.c:298:13:RadioSpiReadRegisters	48	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Drivers/BSP/X-NUCLEO-IDS01Ax/Src/radio_spi.c:347:13:RadioSpiCommandStrobes	40	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Drivers/BSP/X-NUCLEO-IDS01Ax/Src/radio_spi.c:390:13:RadioSpiWriteFifo	48	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Drivers/BSP/X-NUCLEO-IDS01Ax/Src/radio_spi.c:438:13:RadioSpiReadFifo	48	static

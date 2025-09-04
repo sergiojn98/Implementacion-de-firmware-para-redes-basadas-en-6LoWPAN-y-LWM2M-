@@ -1,0 +1,8 @@
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/apps/oma-lwm2m/oma-tlv.c:59:1:get_len_type	4
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/apps/oma-lwm2m/oma-tlv.c:73:1:oma_tlv_read	5
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/apps/oma-lwm2m/oma-tlv.c:107:1:oma_tlv_get_size	2
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/apps/oma-lwm2m/oma-tlv.c:121:1:oma_tlv_write	8
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/apps/oma-lwm2m/oma-tlv.c:174:1:oma_tlv_get_int32	2
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/apps/oma-lwm2m/oma-tlv.c:186:1:oma_tlv_write_int32	7
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/apps/oma-lwm2m/oma-tlv.c:220:1:oma_tlv_write_float32	5
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/apps/oma-lwm2m/oma-tlv.c:270:1:oma_tlv_float32_to_fix	4

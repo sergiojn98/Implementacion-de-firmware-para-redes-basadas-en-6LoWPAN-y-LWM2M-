@@ -1,0 +1,7 @@
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Projects/STM32F401RE-NUCLEO/Examples/S2LP/P2P_demo/Src/cube_hal_f4.c:76:6:SystemClock_Config	3
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Projects/STM32F401RE-NUCLEO/Examples/S2LP/P2P_demo/Src/cube_hal_f4.c:122:13:Error_Handler	1
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Projects/STM32F401RE-NUCLEO/Examples/S2LP/P2P_demo/Src/cube_hal_f4.c:157:6:SystemClockConfig_ExitSTOPMode	1
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Projects/STM32F401RE-NUCLEO/Examples/S2LP/P2P_demo/Src/cube_hal_f4.c:196:6:SystemPower_Configuration	1
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Projects/STM32F401RE-NUCLEO/Examples/S2LP/P2P_demo/Src/cube_hal_f4.c:272:6:APPLI_EnterSLEEPMode	1
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Projects/STM32F401RE-NUCLEO/Examples/S2LP/P2P_demo/Src/cube_hal_f4.c:293:6:APPLI_EnterSTOPMode	1
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Projects/STM32F401RE-NUCLEO/Examples/S2LP/P2P_demo/Src/cube_hal_f4.c:308:6:APPLI_EnterSTANDBYMode	1

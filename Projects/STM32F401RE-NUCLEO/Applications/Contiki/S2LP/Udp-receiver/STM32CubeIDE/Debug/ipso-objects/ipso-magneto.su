@@ -1,0 +1,12 @@
+../../../../../../../../Middlewares/Third_Party/Contiki/apps/oma-lwm2m/lwm2m-object.h:342:1:lwm2m_object_get_coap_resource	16	static
+../../../../../../../../Middlewares/Third_Party/Contiki/apps/oma-lwm2m/lwm2m-object.h:348:1:lwm2m_object_notify_observers	16	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/apps/ipso-objects/ipso-magneto.c:88:1:read_mgnX	48	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/apps/ipso-objects/ipso-magneto.c:99:1:read_mgnY	48	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/apps/ipso-objects/ipso-magneto.c:110:1:read_mgnZ	48	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/apps/ipso-objects/ipso-magneto.c:130:1:lwm2m_get_h_magneto	32	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/apps/ipso-objects/ipso-magneto.c:130:1:lwm2m_put_h_magneto	32	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/apps/ipso-objects/ipso-magneto.c:130:1:lwm2m_post_h_magneto	32	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/apps/ipso-objects/ipso-magneto.c:130:1:lwm2m_delete_h_magneto	32	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/apps/ipso-objects/ipso-magneto.c:133:1:get_magneto	16	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/apps/ipso-objects/ipso-magneto.c:151:1:handle_periodic_timer	24	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/apps/ipso-objects/ipso-magneto.c:193:1:ipso_magneto_init	16	static

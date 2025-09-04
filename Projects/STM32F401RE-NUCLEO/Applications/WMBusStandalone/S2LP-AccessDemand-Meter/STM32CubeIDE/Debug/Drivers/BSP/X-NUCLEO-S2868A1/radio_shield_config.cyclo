@@ -1,0 +1,4 @@
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Drivers/BSP/X-NUCLEO-S2868A1/Src/radio_shield_config.c:82:6:RadioShieldLedInit	1
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Drivers/BSP/X-NUCLEO-S2868A1/Src/radio_shield_config.c:106:6:RadioShieldLedOn	1
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Drivers/BSP/X-NUCLEO-S2868A1/Src/radio_shield_config.c:119:6:RadioShieldLedOff	1
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Drivers/BSP/X-NUCLEO-S2868A1/Src/radio_shield_config.c:132:6:RadioShieldLedToggle	1

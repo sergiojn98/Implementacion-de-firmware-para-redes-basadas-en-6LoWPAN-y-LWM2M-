@@ -1,0 +1,14 @@
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/core/net/ipv6/uip-ds6-nbr.c:76:1:uip_ds6_neighbors_init	8	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/core/net/ipv6/uip-ds6-nbr.c:83:1:uip_ds6_nbr_add	40	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/core/net/ipv6/uip-ds6-nbr.c:127:1:uip_ds6_nbr_rm	16	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/core/net/ipv6/uip-ds6-nbr.c:141:1:uip_ds6_nbr_get_ipaddr	16	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/core/net/ipv6/uip-ds6-nbr.c:148:1:uip_ds6_nbr_get_ll	16	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/core/net/ipv6/uip-ds6-nbr.c:154:1:uip_ds6_nbr_num	16	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/core/net/ipv6/uip-ds6-nbr.c:169:1:uip_ds6_nbr_lookup	24	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/core/net/ipv6/uip-ds6-nbr.c:184:1:uip_ds6_nbr_ll_lookup	16	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/core/net/ipv6/uip-ds6-nbr.c:191:1:uip_ds6_nbr_ipaddr_from_lladdr	24	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/core/net/ipv6/uip-ds6-nbr.c:199:1:uip_ds6_nbr_lladdr_from_ipaddr	24	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/core/net/ipv6/uip-ds6-nbr.c:206:1:uip_ds6_link_neighbor_callback	24	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/core/net/ipv6/uip-ds6-nbr.c:252:1:uip_ds6_neighbor_periodic	16	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/core/net/ipv6/uip-ds6-nbr.c:330:1:uip_ds6_nbr_refresh_reachable_state	24	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/core/net/ipv6/uip-ds6-nbr.c:342:1:uip_ds6_get_least_lifetime_neighbor	24	static

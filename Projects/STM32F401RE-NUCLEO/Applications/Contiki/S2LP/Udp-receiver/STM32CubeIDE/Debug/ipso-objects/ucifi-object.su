@@ -1,0 +1,5 @@
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/apps/ipso-objects/ucifi-object.c:22:1:lwm2m_get_h_ucifi_dev	32	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/apps/ipso-objects/ucifi-object.c:22:1:lwm2m_put_h_ucifi_dev	32	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/apps/ipso-objects/ucifi-object.c:22:1:lwm2m_post_h_ucifi_dev	32	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/apps/ipso-objects/ucifi-object.c:22:1:lwm2m_delete_h_ucifi_dev	32	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/Third_Party/Contiki/apps/ipso-objects/ucifi-object.c:26:1:ipso_ucifi_init	8	static

@@ -1,0 +1,10 @@
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Drivers/BSP/Components/S2LP/S2LP_Library/Src/S2LP_Gpio.c:182:6:S2LPGpioInit	24	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Drivers/BSP/Components/S2LP/S2LP_Library/Src/S2LP_Gpio.c:209:6:S2LPGpioSetLevel	24	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Drivers/BSP/Components/S2LP/S2LP_Library/Src/S2LP_Gpio.c:240:13:S2LPGpioGetLevel	24	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Drivers/BSP/Components/S2LP/S2LP_Library/Src/S2LP_Gpio.c:267:6:S2LPGpioIrqDeInit	24	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Drivers/BSP/Components/S2LP/S2LP_Library/Src/S2LP_Gpio.c:297:6:S2LPGpioIrqInit	32	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Drivers/BSP/Components/S2LP/S2LP_Library/Src/S2LP_Gpio.c:320:6:S2LPGpioIrqConfig	32	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Drivers/BSP/Components/S2LP/S2LP_Library/Src/S2LP_Gpio.c:369:6:S2LPGpioIrqGetMask	32	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Drivers/BSP/Components/S2LP/S2LP_Library/Src/S2LP_Gpio.c:400:6:S2LPGpioIrqGetStatus	32	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Drivers/BSP/Components/S2LP/S2LP_Library/Src/S2LP_Gpio.c:420:6:S2LPGpioIrqClearStatus	16	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Drivers/BSP/Components/S2LP/S2LP_Library/Src/S2LP_Gpio.c:435:7:S2LPGpioIrqCheckFlag	32	static

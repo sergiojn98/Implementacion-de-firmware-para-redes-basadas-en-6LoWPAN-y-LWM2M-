@@ -1,0 +1,15 @@
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/ST/Contiki_STM32_Library/Src/radio-driver.c:295:1:radio_printstatus	16	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/ST/Contiki_STM32_Library/Src/radio-driver.c:342:1:radio_strobe	16	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/ST/Contiki_STM32_Library/Src/radio-driver.c:353:6:radio_set_ready_state	32	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/ST/Contiki_STM32_Library/Src/radio-driver.c:413:1:Radio_init	16	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/ST/Contiki_STM32_Library/Src/radio-driver.c:615:1:Radio_prepare	16	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/ST/Contiki_STM32_Library/Src/radio-driver.c:693:1:Radio_transmit	32	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/ST/Contiki_STM32_Library/Src/radio-driver.c:819:12:Radio_send	16	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/ST/Contiki_STM32_Library/Src/radio-driver.c:855:12:Radio_read	32	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/ST/Contiki_STM32_Library/Src/radio-driver.c:907:1:Radio_channel_clear	24	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/ST/Contiki_STM32_Library/Src/radio-driver.c:938:1:Radio_receiving_packet	4	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/ST/Contiki_STM32_Library/Src/radio-driver.c:950:1:Radio_pending_packet	8	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/ST/Contiki_STM32_Library/Src/radio-driver.c:963:1:Radio_off	16	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/ST/Contiki_STM32_Library/Src/radio-driver.c:1019:12:Radio_on	16	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/ST/Contiki_STM32_Library/Src/radio-driver.c:1062:1:process_thread_subGHz_radio_process	40	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/ST/Contiki_STM32_Library/Src/radio-driver.c:1146:1:Radio_interrupt_callback	24	static

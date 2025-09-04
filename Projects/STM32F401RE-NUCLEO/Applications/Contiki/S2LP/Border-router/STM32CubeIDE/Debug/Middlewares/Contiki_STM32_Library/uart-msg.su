@@ -1,0 +1,5 @@
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/ST/Contiki_STM32_Library/Src/uart-msg.c:80:6:HAL_UART_RxCpltCallback	16	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/ST/Contiki_STM32_Library/Src/uart-msg.c:88:1:uart1_set_input	16	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/ST/Contiki_STM32_Library/Src/uart-msg.c:101:1:slip_arch_init	16	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/ST/Contiki_STM32_Library/Src/uart-msg.c:115:1:slip_arch_writeb	16	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Middlewares/ST/Contiki_STM32_Library/Src/uart-msg.c:126:6:uart_send_msg	16	static

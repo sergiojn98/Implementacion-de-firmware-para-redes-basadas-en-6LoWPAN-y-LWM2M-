@@ -1,0 +1,11 @@
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Drivers/BSP/Components/S2LP/S2LP_Library/Src/S2LP_Fifo.c:116:9:S2LPFifoReadNumberBytesRxFifo	16	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Drivers/BSP/Components/S2LP/S2LP_Library/Src/S2LP_Fifo.c:130:9:S2LPFifoReadNumberBytesTxFifo	16	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Drivers/BSP/Components/S2LP/S2LP_Library/Src/S2LP_Fifo.c:147:6:S2LPFifoSetAlmostFullThresholdRx	24	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Drivers/BSP/Components/S2LP/S2LP_Library/Src/S2LP_Fifo.c:170:9:S2LPFifoGetAlmostFullThresholdRx	16	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Drivers/BSP/Components/S2LP/S2LP_Library/Src/S2LP_Fifo.c:187:6:S2LPFifoSetAlmostEmptyThresholdRx	24	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Drivers/BSP/Components/S2LP/S2LP_Library/Src/S2LP_Fifo.c:208:9:S2LPFifoGetAlmostEmptyThresholdRx	16	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Drivers/BSP/Components/S2LP/S2LP_Library/Src/S2LP_Fifo.c:227:6:S2LPFifoSetAlmostFullThresholdTx	24	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Drivers/BSP/Components/S2LP/S2LP_Library/Src/S2LP_Fifo.c:250:9:S2LPFifoGetAlmostFullThresholdTx	16	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Drivers/BSP/Components/S2LP/S2LP_Library/Src/S2LP_Fifo.c:267:6:S2LPFifoSetAlmostEmptyThresholdTx	24	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Drivers/BSP/Components/S2LP/S2LP_Library/Src/S2LP_Fifo.c:290:9:S2LPFifoGetAlmostEmptyThresholdTx	16	static
+/Users/sergiojimenezsanchez/Desktop/prueba/STM32CubeExpansion_SUBG1_V3.3.0(1)/Drivers/BSP/Components/S2LP/S2LP_Library/Src/S2LP_Fifo.c:306:6:S2LPFifoMuxRxFifoIrqEnable	24	static
